@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+.venv_namebert/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+#Large dataset
+data/
+data_processed/
+
+# IDE
+.vscode/
